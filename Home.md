@@ -4,7 +4,8 @@
 [Exploratory analysis](https://github.com/kiryl-zaytes/data_portfolio/blob/master/eda/loan_analysis/loan_analysis.md)
 
 
-A/B testing:
+### A/B testing:
+
 [old_new pages analysis](https://github.com/kiryl-zaytes/data_portfolio/blob/master/ab_testing/new_page_AB/Analyze_ab_test_results_notebook.ipynb)
 
 [Test a Perceptual Phenomenon](https://github.com/kiryl-zaytes/data_portfolio/blob/master/ab_testing/perceptual_phenomenon/Test%20a%20Perceptual%20Phenomenon.ipynb)

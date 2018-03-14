@@ -1,4 +1,6 @@
-[Explanatory analysis](https://public.tableau.com/profile/kirillzayets#!/vizhome/ProsperLoan_3/loans_story?publish=yes)
+### Visualization:
+ - [Explanatory analysis](https://public.tableau.com/profile/kirillzayets#!/vizhome/ProsperLoan_3/loans_story?publish=yes)
+Created a data visualization using Tableau for loans EDA.
 
 
 ### EDA:

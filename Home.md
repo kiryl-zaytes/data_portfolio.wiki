@@ -19,6 +19,7 @@ Compute descriptive statistics. Set up a hypothesis test, make inferences from a
 
 ### Data wrangling in Python:
  - [Dogs breeds](https://github.com/kiryl-zaytes/data_portfolio/blob/master/wrangling/dogs/wrangle_act.ipynb)
+Used Python and its libraries to gather data from a variety of sources and in a variety of formats, assessed its quality and tidiness, cleaned it. 
 
  - [Soccer db](https://github.com/kiryl-zaytes/data_portfolio/blob/master/wrangling/soccer/Investigate_a_Dataset.ipynb)    
 Conducted analysis and documented findings on a soccer database . Get used to Pandas and NumPy to answer the questions, report on insights. 

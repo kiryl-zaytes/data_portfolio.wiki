@@ -11,7 +11,7 @@
 [Test a Perceptual Phenomenon](https://github.com/kiryl-zaytes/data_portfolio/blob/master/ab_testing/perceptual_phenomenon/Test%20a%20Perceptual%20Phenomenon.ipynb)
 
 ### Data wrangling in Python:
-[Dogs breed](https://github.com/kiryl-zaytes/data_portfolio/blob/master/wrangling/dogs/wrangle_act.ipynb)
+[Dogs breeds](https://github.com/kiryl-zaytes/data_portfolio/blob/master/wrangling/dogs/wrangle_act.ipynb)
 
 [Soccer db](https://github.com/kiryl-zaytes/data_portfolio/blob/master/wrangling/soccer/Investigate_a_Dataset.ipynb)
 

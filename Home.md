@@ -14,7 +14,8 @@ In this project, I made use of Python to explore data related to bikeshare syste
  - [Clickthrough rating for pages analysis](https://github.com/kiryl-zaytes/data_portfolio/blob/master/ab_testing/new_page_AB/Analyze_ab_test_results_notebook.ipynb)    
 For this project, I worked to understand the results of an A/B test run by an e-commerce website. The goal was to understand if they should implement the new page, keep the old page, or perhaps run the experiment longer to make their decision.
 
-[Test a Perceptual Phenomenon](https://github.com/kiryl-zaytes/data_portfolio/blob/master/ab_testing/perceptual_phenomenon/Test%20a%20Perceptual%20Phenomenon.ipynb)
+ - [Test a Perceptual Phenomenon](https://github.com/kiryl-zaytes/data_portfolio/blob/master/ab_testing/perceptual_phenomenon/Test%20a%20Perceptual%20Phenomenon.ipynb)
+Compute descriptive statistics. Set up a hypothesis test, make inferences from a sample, and draw conclusions based on the results. Draw valid conclusions about data.
 
 ### Data wrangling in Python:
  - [Dogs breeds](https://github.com/kiryl-zaytes/data_portfolio/blob/master/wrangling/dogs/wrangle_act.ipynb)

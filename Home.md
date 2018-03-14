@@ -2,8 +2,10 @@
 
 
 ### EDA:
-[Exploratory analysis](https://github.com/kiryl-zaytes/data_portfolio/blob/master/eda/loan_analysis/loan_analysis.md)
+[Exploratory analysis of loans](https://github.com/kiryl-zaytes/data_portfolio/blob/master/eda/loan_analysis/loan_analysis.md)
 
+[Bikes share](https://github.com/kiryl-zaytes/data_portfolio/blob/master/bikes_sharing/Bike_Share_Analysis.ipynb)
+In this project, I made use of Python to explore data related to bikeshare systems for three major bikeshare systems in the United States. I performed data wrangling to unify the format of data from the three systems and wrote code to compute descriptive statistics.
 
 ### A/B testing:
 

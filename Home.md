@@ -2,7 +2,11 @@
 
 
 ### EDA:
- - [Exploratory analysis of loans](https://github.com/kiryl-zaytes/data_portfolio/blob/master/eda/loan_analysis/loan_analysis.md)
+ - [Exploratory analysis of loans](https://github.com/kiryl-zaytes/data_portfolio/blob/master/eda/loan_analysis/loan_analysis.md)   
+Understand the distribution of a variable and to check for anomalies and outliers
+Learn how to quantify and visualize individual variables within a data set by using appropriate plots such as scatter plots, histograms, bar charts, and box plots
+Explore variables to identify the most important variables and relationships within a data set before building predictive models; calculate correlations, and investigate conditional means
+Learn methods and visualizations for examining relationships among multiple variables, such as reshaping data frames and using aesthetics like color and shape to uncover more information. Project was done in R language.
 
  - [Bikes share](https://github.com/kiryl-zaytes/data_portfolio/blob/master/bikes_sharing/Bike_Share_Analysis.ipynb)    
 In this project, I made use of Python to explore data related to bikeshare systems for three major bikeshare systems in the United States. I performed data wrangling to unify the format of data from the three systems and wrote code to compute descriptive statistics.

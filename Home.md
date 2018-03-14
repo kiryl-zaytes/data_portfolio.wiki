@@ -16,5 +16,6 @@ In this project, I made use of Python to explore data related to bikeshare syste
 ### Data wrangling in Python:
 [Dogs breeds](https://github.com/kiryl-zaytes/data_portfolio/blob/master/wrangling/dogs/wrangle_act.ipynb)
 
-[Soccer db](https://github.com/kiryl-zaytes/data_portfolio/blob/master/wrangling/soccer/Investigate_a_Dataset.ipynb)
+[Soccer db](https://github.com/kiryl-zaytes/data_portfolio/blob/master/wrangling/soccer/Investigate_a_Dataset.ipynb)    
+Conducted analysis and documented findings on a soccer database . Get used to Pandas and NumPy to answer the questions, report on insights. 
 

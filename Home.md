@@ -1,6 +1,7 @@
 [Explanatory analysis](https://public.tableau.com/profile/kirillzayets#!/vizhome/ProsperLoan_3/loans_story?publish=yes)
 
 
+### EDA
 [Exploratory analysis](https://github.com/kiryl-zaytes/data_portfolio/blob/master/eda/loan_analysis/loan_analysis.md)
 
 

@@ -14,8 +14,8 @@ In this project, I made use of Python to explore data related to bikeshare syste
 [Test a Perceptual Phenomenon](https://github.com/kiryl-zaytes/data_portfolio/blob/master/ab_testing/perceptual_phenomenon/Test%20a%20Perceptual%20Phenomenon.ipynb)
 
 ### Data wrangling in Python:
-[Dogs breeds](https://github.com/kiryl-zaytes/data_portfolio/blob/master/wrangling/dogs/wrangle_act.ipynb)
+ - [Dogs breeds](https://github.com/kiryl-zaytes/data_portfolio/blob/master/wrangling/dogs/wrangle_act.ipynb)
 
-[Soccer db](https://github.com/kiryl-zaytes/data_portfolio/blob/master/wrangling/soccer/Investigate_a_Dataset.ipynb)    
+ - [Soccer db](https://github.com/kiryl-zaytes/data_portfolio/blob/master/wrangling/soccer/Investigate_a_Dataset.ipynb)    
 Conducted analysis and documented findings on a soccer database . Get used to Pandas and NumPy to answer the questions, report on insights. 
 

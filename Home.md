@@ -1,3 +1,7 @@
+### Machine Learning
+- [Finding donors](https://github.com/kiryl-zaytes/data_portfolio/blob/master/ml/FindingDonors/finding_donors.ipynb)
+- [Flowers Classifier](https://github.com/kiryl-zaytes/data_portfolio/tree/master/ml/FlowersClassifier)
+- [Identify Customer Segments](https://github.com/kiryl-zaytes/data_portfolio/tree/master/ml/IdentifyCustomerSegments)
 ### Visualization:
  - [Explanatory analysis](https://public.tableau.com/profile/kirillzayets#!/vizhome/ProsperLoan_3/loans_story?publish=yes)
 Created a data visualization using Tableau for loans EDA.
